@@ -1,0 +1,75 @@
+:root {
+  --bg: #f8f3ea;
+  --surface: #ffffff;
+  --surface-alt: #efe5d8;
+  --ink: #33241f;
+  --muted: #705e55;
+  --accent: #c75b24;
+  --accent-dark: #873817;
+  --navy: #4a281f;
+  --navy-2: #77422d;
+  --gold: #d69a45;
+  --border: #ddd0c1;
+  --radius: 2px;
+  --shadow: 0 18px 50px rgba(74, 40, 31, 0.14);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 2px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  border: 1px solid transparent;
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: rgba(199, 91, 36, 0.72);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.notice {
+  background: #fff7ed;
+  border-left: 4px solid var(--accent);
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
