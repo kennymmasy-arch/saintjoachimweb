@@ -1,27 +1,28 @@
 :root {
-  --bg: #f8f3ea;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-alt: #efe5d8;
-  --ink: #33241f;
-  --muted: #705e55;
-  --accent: #c75b24;
-  --accent-dark: #873817;
-  --navy: #4a281f;
-  --navy-2: #77422d;
-  --gold: #d69a45;
-  --border: #ddd0c1;
+  --surface-alt: #fbf6ee;
+  --ink: #34271f;
+  --muted: #78685d;
+  --accent: #e09a20;
+  --accent-dark: #b56f12;
+  --navy: #713816;
+  --navy-2: #93491a;
+  --gold: #f2ad2c;
+  --border: #e5d9c9;
   --radius: 2px;
-  --shadow: 0 18px 50px rgba(74, 40, 31, 0.14);
+  --shadow: 0 18px 50px rgba(113, 56, 22, 0.14);
 }
 
 body {
   background: var(--bg);
   color: var(--ink);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
 }
 
 h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 500;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
 }
 
 .badge {
